@@ -1,8 +1,5 @@
-// ===== 1. Data: load from array of objects =====
-let students = [
-  { id: 1, name: "sok",  age: 20, gender: "Male" },
-  { id: 2, name: "maly", age: 25, gender: "Female" }
-];
+// ===== 1. Data: array of objects (starts empty, add students with the form) =====
+let students = [];
 
 // null = Add mode, otherwise the ID of the student being edited
 let editingId = null;
